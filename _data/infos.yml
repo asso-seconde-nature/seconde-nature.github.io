@@ -20,19 +20,9 @@
   domains:
       - 'Materiaux'
       - 'Jardin'
-- name: Thomas
-  content: "Bénévole"
-  image: /assets/img/thomas.jpeg
-  keywords:
-      - 'Coordination'
-      - 'Système information'
-      - 'Sécurité'
-      - 'Secourisme'
-  domains:
-      - ''
-- name: Cecile
-  content: "Bénévole"
-  image: /assets/img/cecile.jpeg
+- name: Amandine
+  content: "Coordinatrice"
+  image: /assets/img/amandine.jpeg
   keywords:
       - 'Coordination'
       - 'Reseaux sociaux'
@@ -65,7 +55,31 @@
       - 'Travaux'
   domains:
       - 'Materiaux'
-
+- name: Thomas
+  content: "Bénévole"
+  image: /assets/img/thomas.jpeg
+  keywords:
+      - 'Coordination'
+      - 'Système information'
+      - 'Sécurité'
+      - 'Secourisme'
+  domains:
+      - ''
+- name: Domi
+  content: "Bénévole"
+  image: /assets/img/person.png
+  keywords:
+      - 'Travaux'
+  domains:
+      - 'Materiaux'
+      - 'Hifi'
+- name: Thierry
+  content: "Bénévole"
+  image: /assets/img/person.png
+  keywords:
+      - 'Travaux'
+  domains:
+      - 'Materiaux'
 
 
   
