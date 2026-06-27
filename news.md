@@ -1,19 +1,28 @@
 ---
 layout: home
-title: News
-description: Nouvelles !
+title: Actualités
+description: "Les dernières actualités de la recyclerie Seconde Nature."
 ---
-<section id="news" class="mini-section mt-6 bg-gray-light">
-  <div class="container-lg p-responsive">
-    <div class="mt-md-12 clearfix gutter-spacious">
+<section class="page-hero">
+  <div class="container-lg">
+    <span class="tag tag--red">Actualités</span>
+    <h1>Les dernières nouvelles.</h1>
+    <p class="lead">Événements, avancées du projet et temps forts de la recyclerie.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container-lg">
+    <div class="row g-4">
       {% for hi in site.data.news %}
-      <div class="mb-4 float-left">
-        <img class="d-block pr-4 float-left" style="width: 80px;" src="{{ hi.image }}">
-        {{ hi.name }}
-        <h2 class="alt-h3 mb-2">
-          {{ hi.content }}
-          <a href="{{ hi.link }}" target="_blank">Plus d'infos</a>
-        </h2>
+      <div class="col-md-6">
+        <div class="feature" style="flex-direction:row;align-items:flex-start;gap:1rem;">
+          {% if hi.image %}<img src="{{ hi.image }}" alt="" style="width:72px;height:72px;object-fit:contain;flex:none;">{% endif %}
+          <div>
+            <h3 style="font-size:var(--step-1);">{{ hi.name }}</h3>
+            <p>{{ hi.content }} {% if hi.link %}<a href="{{ hi.link }}" target="_blank" rel="noopener">Plus d'infos</a>{% endif %}</p>
+          </div>
+        </div>
       </div>
       {% endfor %}
     </div>

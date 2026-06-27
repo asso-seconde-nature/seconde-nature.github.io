@@ -1,8 +1,20 @@
 ---
 title: Adhérer
 layout: home
-description: "Adhérer"
+description: "Adhérez à la recyclerie Seconde Nature comme adhérent·e et/ou bénévole."
 ---
-<h1 style="text-align: center;">Rejoignez nous en tant qu'adhérent et/ou bénévole</h1>
+<section class="page-hero">
+  <div class="container-lg">
+    <span class="tag tag--green">Adhésion</span>
+    <h1>Rejoignez-nous, adhérent·e ou bénévole.</h1>
+    <p class="lead">L'adhésion donne accès à l'apport d'objets, au prêt, et soutient toute l'activité de la recyclerie. Ça se passe ci-dessous.</p>
+  </div>
+</section>
 
-<iframe id="haWidget" allowtransparency="true" scrolling="auto" src="https://www.helloasso.com/associations/seconde-nature-17/adhesions/adhesion/widget" style="width: 100%; height: 750px; border: none;"></iframe>
+<section class="section">
+  <div class="container-lg">
+    <div class="embed-frame">
+      <iframe id="haWidget" title="Adhésion en ligne" allowtransparency="true" scrolling="auto" src="https://www.helloasso.com/associations/seconde-nature-17/adhesions/adhesion/widget" style="height:750px;"></iframe>
+    </div>
+  </div>
+</section>

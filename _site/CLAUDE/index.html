@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>CLAUDE.md | Seconde Nature</title>
+<meta name="generator" content="Jekyll v3.9.3" />
+<meta property="og:title" content="CLAUDE.md" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Objets de seconde main economique et solidaire" />
+<meta property="og:description" content="Objets de seconde main economique et solidaire" />
+<link rel="canonical" href="http://localhost:4000/CLAUDE/" />
+<meta property="og:url" content="http://localhost:4000/CLAUDE/" />
+<meta property="og:site_name" content="Seconde Nature" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="CLAUDE.md" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Objets de seconde main economique et solidaire","headline":"CLAUDE.md","url":"http://localhost:4000/CLAUDE/"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="stylesheet" href="/assets/css/style.css?v=7bc08b5628f25d8948065d1e3a89bbc40487424b">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      
+      <h1><a href="http://localhost:4000/">Seconde Nature</a></h1>
+      
+
+      <h1 id="claudemd">CLAUDE.md</h1>
+
+<p>This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.</p>
+
+<h2 id="overview">Overview</h2>
+
+<p>Jekyll static site for <strong>Seconde Nature</strong>, a French nonprofit recyclerie (reuse/repair/recycling association) in CDC Cœur de Saintonge. Deployed via <strong>GitHub Pages</strong> (the repo name <code class="language-plaintext highlighter-rouge">seconde-nature.github.io</code> is the GitHub Pages convention). Custom domain set in <code class="language-plaintext highlighter-rouge">CNAME</code>. All user-facing content is in <strong>French</strong>.</p>
+
+<h2 id="commands">Commands</h2>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bundle <span class="nb">install</span>                 <span class="c"># install gems (first time)</span>
+bundle <span class="nb">exec </span>jekyll serve       <span class="c"># serve locally at http://localhost:4000 with live reload</span>
+bundle <span class="nb">exec </span>jekyll build       <span class="c"># build static site into _site/</span>
+bundle <span class="nb">exec </span>htmlproofer _site  <span class="c"># validate links/HTML (html-proofer is in the dev gem group)</span>
+</code></pre></div></div>
+
+<p>GitHub Pages rebuilds automatically on push to the default branch — there is no separate deploy step. <code class="language-plaintext highlighter-rouge">_site/</code> is the generated output and should not be hand-edited.</p>
+
+<h2 id="architecture">Architecture</h2>
+
+<ul>
+  <li><strong>Pages are top-level <code class="language-plaintext highlighter-rouge">.md</code> files</strong> at the repo root (<code class="language-plaintext highlighter-rouge">index.md</code>, <code class="language-plaintext highlighter-rouge">recycle.md</code>, <code class="language-plaintext highlighter-rouge">faq.md</code>, <code class="language-plaintext highlighter-rouge">ia.md</code>, etc.). Each has YAML front matter (<code class="language-plaintext highlighter-rouge">layout</code>, <code class="language-plaintext highlighter-rouge">title</code>, <code class="language-plaintext highlighter-rouge">description</code>) followed by content. Despite the <code class="language-plaintext highlighter-rouge">.md</code> extension, content is mostly raw <strong>Bootstrap 5 HTML</strong> with Liquid templating, not Markdown prose. The permalink for <code class="language-plaintext highlighter-rouge">foo.md</code> is <code class="language-plaintext highlighter-rouge">/foo</code> (<code class="language-plaintext highlighter-rouge">permalink: pretty</code> in <code class="language-plaintext highlighter-rouge">_config.yml</code>).</li>
+  <li><strong><code class="language-plaintext highlighter-rouge">_layouts/home.html</code></strong> is the single layout used by nearly every page — it just wraps content with <code class="language-plaintext highlighter-rouge">header.html</code> + <code class="language-plaintext highlighter-rouge">footer.html</code> includes. <code class="language-plaintext highlighter-rouge">case_study_redirect.html</code> is a minimal redirect layout.</li>
+  <li><strong><code class="language-plaintext highlighter-rouge">_includes/header.html</code></strong> holds the full <code class="language-plaintext highlighter-rouge">&lt;head&gt;</code>, the Bootstrap navbar (the site’s primary navigation — add new pages to the nav menu here), Google Analytics (production only), and the Odoo LiveChat widget. <code class="language-plaintext highlighter-rouge">footer.html</code> closes the page.</li>
+  <li><strong><code class="language-plaintext highlighter-rouge">_data/*.yml</code></strong> drives content via Liquid loops. Pages iterate over <code class="language-plaintext highlighter-rouge">site.data.&lt;name&gt;</code> to render cards/tables rather than hardcoding entries. To change services, missions, partners, pricing, hours, or collected-item lists, <strong>edit the YAML in <code class="language-plaintext highlighter-rouge">_data/</code>, not the page HTML</strong>. E.g. <code class="language-plaintext highlighter-rouge">index.md</code> loops over <code class="language-plaintext highlighter-rouge">site.data.missions</code>. (<code class="language-plaintext highlighter-rouge">_includes/project-table.html</code> is unused legacy from the old theme.)</li>
+  <li><strong>Styling</strong>: the site has a <strong>custom design system</strong> (“L’Étiquette” — a recyclerie price-tag identity) in <code class="language-plaintext highlighter-rouge">assets/css/custom.scss</code>, imported by <code class="language-plaintext highlighter-rouge">assets/css/style.scss</code>. There is <strong>no Jekyll theme</strong> (the Cayman <code class="language-plaintext highlighter-rouge">remote_theme</code> was dropped). Bootstrap 5.3 + modern-normalize load from CDN in <code class="language-plaintext highlighter-rouge">header.html</code> <strong>before</strong> <code class="language-plaintext highlighter-rouge">style.css</code>, so the custom layer overrides Bootstrap; Bootstrap is kept only for behaviour (nav dropdowns, carousel, accordion) and is re-themed via its <code class="language-plaintext highlighter-rouge">--bs-*</code> CSS variables. Design tokens, the <code class="language-plaintext highlighter-rouge">.tag</code>/<code class="language-plaintext highlighter-rouge">.btn-tag</code> signature components, fonts (Bricolage Grotesque / Instrument Sans / Spline Sans Mono) and per-component styles all live in <code class="language-plaintext highlighter-rouge">custom.scss</code>. Pages follow a <code class="language-plaintext highlighter-rouge">.page-hero</code> + <code class="language-plaintext highlighter-rouge">.section</code> + <code class="language-plaintext highlighter-rouge">.tag</code> eyebrow structure.
+    <ul>
+      <li><strong>SCSS gotcha</strong>: GitHub Pages pins the old <code class="language-plaintext highlighter-rouge">jekyll-sass-converter 1.5.2</code> (libsass), which errors on <code class="language-plaintext highlighter-rouge">clamp(&lt;rem&gt; + &lt;vw&gt;, …)</code> — wrap any additive term in <code class="language-plaintext highlighter-rouge">calc()</code>, e.g. <code class="language-plaintext highlighter-rouge">clamp(2rem, calc(1.6rem + 4vw), 5rem)</code>.</li>
+    </ul>
+  </li>
+  <li><strong>Assets</strong>: images/media in <code class="language-plaintext highlighter-rouge">assets/img/</code>.</li>
+</ul>
+
+<h2 id="conventions">Conventions</h2>
+
+<ul>
+  <li>Contact CTAs link to the <strong><code class="language-plaintext highlighter-rouge">/contact</code> page</strong> (the <code class="language-plaintext highlighter-rouge">_includes/contact-form.html</code> form), optionally pre-selecting a reason via <code class="language-plaintext highlighter-rouge">?motif=&lt;value&gt;</code> (e.g. <code class="language-plaintext highlighter-rouge">dons</code>, <code class="language-plaintext highlighter-rouge">benevolat</code>, <code class="language-plaintext highlighter-rouge">partenariat</code>, <code class="language-plaintext highlighter-rouge">action</code>, <code class="language-plaintext highlighter-rouge">repair</code>, <code class="language-plaintext highlighter-rouge">pret</code>, <code class="language-plaintext highlighter-rouge">livraison</code>, <code class="language-plaintext highlighter-rouge">scenographie</code>, <code class="language-plaintext highlighter-rouge">autre</code>) — follow this pattern for new CTAs instead of <code class="language-plaintext highlighter-rouge">mailto:</code>. The form posts to <strong>FormSubmit.co</strong> (target set by <code class="language-plaintext highlighter-rouge">form_target</code> in <code class="language-plaintext highlighter-rouge">_config.yml</code>); GitHub Pages is static, so no SMTP/secret can live in the site. It submits via AJAX with a no-JS fallback (<code class="language-plaintext highlighter-rouge">_next</code> → <code class="language-plaintext highlighter-rouge">/merci</code>). FormSubmit requires a one-time activation: the first real submission triggers a confirmation email whose link must be clicked before delivery works.</li>
+  <li><code class="language-plaintext highlighter-rouge">safe: true</code> is set in <code class="language-plaintext highlighter-rouge">_config.yml</code>, so only whitelisted/GitHub-Pages-approved plugins run. Adding a new plugin requires it to be GitHub Pages-supported (see the <code class="language-plaintext highlighter-rouge">github-pages</code> gem) or the build will silently ignore it.</li>
+  <li>Deployment is the <strong>classic GitHub Pages build</strong> (no <code class="language-plaintext highlighter-rouge">.github/workflows</code>), so only whitelisted plugins load. Used plugin-provided tags are `` (footer) and `<!-- Begin Jekyll SEO tag v2.8.0 --></li>
+</ul>
+<title>CLAUDE.md | Seconde Nature</title>
+<meta name="generator" content="Jekyll v3.9.3" />
+
+<meta property="og:title" content="CLAUDE.md" />
+
+<meta property="og:locale" content="en_US" />
+
+<meta name="description" content="Objets de seconde main economique et solidaire" />
+
+<meta property="og:description" content="Objets de seconde main economique et solidaire" />
+
+<link rel="canonical" href="http://localhost:4000/CLAUDE/" />
+
+<meta property="og:url" content="http://localhost:4000/CLAUDE/" />
+
+<meta property="og:site_name" content="Seconde Nature" />
+
+<meta property="og:type" content="website" />
+
+<meta name="twitter:card" content="summary" />
+
+<meta property="twitter:title" content="CLAUDE.md" />
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Objets de seconde main economique et solidaire","headline":"CLAUDE.md","url":"http://localhost:4000/CLAUDE/"}</script>
+
+<!-- End Jekyll SEO tag -->
+<p>` — both whitelisted. The <code class="language-plaintext highlighter-rouge">Gemfile</code>/<code class="language-plaintext highlighter-rouge">Gemfile.lock</code> are <strong>ignored by the classic builder</strong> (it uses its own pinned <code class="language-plaintext highlighter-rouge">github-pages</code> gem env); they only matter for local <code class="language-plaintext highlighter-rouge">bundle exec</code>.</p>
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">header.html</code> loads Highcharts (CDN) globally — currently unused by any page (<code class="language-plaintext highlighter-rouge">ia.md</code> is text/images), kept for future stock-automation visualizations.</li>
+</ul>
+
+
+      
+      <div class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray">
+        This site is open source. <a href="https://github.com/asso-seconde-nature/seconde-nature.github.io/edit/gh-pages/CLAUDE.md">Improve this page</a>.
+      </div>
+      
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
+    <script>anchors.add();</script>
+  </body>
+</html>

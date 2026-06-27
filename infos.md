@@ -1,31 +1,37 @@
 ---
 layout: home
-title: Seconde Nature
-description: Economie sociale et solidaire, Insertion, seconde main.
+title: Horaires
+description: "Horaires d'ouverture de la recyclerie Seconde Nature à Saint-Porchaire."
 ---
-<h2 style="text-align: center;">Horaires d'ouvertures (mis à jour régulièrement)</h2>
-<div class="row">
-  <div class="col d-flex justify-content-center">
-    <iframe src="https://calendar.google.com/calendar/embed?height=800&wkst=2&ctz=Europe%2FZurich&showPrint=0&mode=WEEK&src=NDQzMDBmZDg3ODcxMTM0YjM5ZTc5NTNkZDhkMTBjMzEyYmY5NTViNjllYmNkZTg1NGYwOGExYzYxYTJmZjg3YkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%230b8043" style="border-width:0" width="100%" height="800" frameborder="0" scrolling="no"></iframe>
+<section class="page-hero">
+  <div class="container-lg">
+    <span class="tag tag--red">Infos pratiques</span>
+    <h1>Horaires d'ouverture</h1>
+    <p class="lead">La recyclerie ouvre selon la disponibilité des bénévoles. L'agenda ci-dessous est mis à jour régulièrement.</p>
   </div>
-</div>
+</section>
 
-<h2 style="text-align: center;">Horaires hebdomadaires théoriques (selon la disponibilité des bénévoles)</h2>
-<table class="table table-striped table-bordered">
-  <thead>
-    <tr>
-      <th scope="col">Jour</th>
-      <th scope="col">Horaires Recyclerie</th>
-      <th scope="col">Horaires Réparation</th>
-    </tr>
-  </thead>
-  <tbody>
-    {% for hi in site.data.horaires %}
-      <tr class="table-{{ hi.status }}">
-        <th scope="row">{{ hi.name }}</th>
-        <td>{{ hi.horaires }}</td>
-        <td>{{ hi.horaires_repair }}</td>
-      </tr>
-    {% endfor %}
-  </tbody>
-</table>
+<section class="section">
+  <div class="container-lg">
+    <div class="section__head"><span class="tag tag--green">Agenda</span><h2>Cette semaine</h2></div>
+    <div class="embed-frame">
+      <iframe title="Agenda d'ouverture de la recyclerie" src="https://calendar.google.com/calendar/embed?height=700&wkst=2&ctz=Europe%2FParis&showPrint=0&mode=WEEK&src=NDQzMDBmZDg3ODcxMTM0YjM5ZTc5NTNkZDhkMTBjMzEyYmY5NTViNjllYmNkZTg1NGYwOGExYzYxYTJmZjg3YkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%230b8043" height="700" scrolling="no"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper">
+  <div class="container-lg">
+    <div class="section__head"><span class="tag">Repères</span><h2>Horaires hebdomadaires théoriques</h2><p class="lead">Donnés à titre indicatif, selon la disponibilité des bénévoles.</p></div>
+    <table class="table table-striped">
+      <thead>
+        <tr><th scope="col">Jour</th><th scope="col">Recyclerie</th><th scope="col">Réparation</th></tr>
+      </thead>
+      <tbody>
+        {% for hi in site.data.horaires %}
+        <tr class="table-{{ hi.status }}"><th scope="row">{{ hi.name }}</th><td>{{ hi.horaires }}</td><td>{{ hi.horaires_repair }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>

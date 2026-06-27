@@ -1,31 +1,45 @@
 ---
 layout: home
-title: Seconde Nature
-description: Automatisation des stocks avec l'IA
+title: Projet IA
+description: "Automatiser la gestion des stocks de la recyclerie grâce à l'IA."
 ---
-<h1 style="text-align: center;">Problématique</h1>
+<section class="page-hero">
+  <div class="container-lg">
+    <span class="tag">Projet · IA</span>
+    <h1>Automatiser les stocks grâce à l'IA.</h1>
+    <p class="lead">Référencer chaque objet prend du temps. On teste l'intelligence artificielle pour l'accélérer, photo après photo.</p>
+  </div>
+</section>
 
-<ul class="list-center">
-   <li>Pour gérer correctement les stocks, répondre aux obligations réglementaires et celles des éco-organismes, il faut renseigner beaucoup d'informations sur chaque article</li>
-   <li>Ca prend 2 min par article minimum en prenant une photo de l'article en plusieurs fois (carnet papier, saisie informatique)</li>
-   <li>Il n' y pas toujours une personne disponible pour gérer les apports, ni pour saisir les infos</li>
-</ul>
+<section class="section">
+  <div class="container-lg">
+    <div class="section__head"><span class="tag tag--red">Le constat</span><h2>La problématique</h2></div>
+    <ul class="list-center">
+      <li>Gérer les stocks et répondre aux obligations des éco-organismes demande beaucoup d'informations par article.</li>
+      <li>Compter au moins 2 min par article : photo, carnet papier, puis saisie informatique.</li>
+      <li>Une personne n'est pas toujours disponible pour gérer les apports ni saisir les infos.</li>
+    </ul>
+  </div>
+</section>
 
-<h1 style="text-align: center;">Ce que nous sommes en train de tester</h1>
+<section class="section section--paper">
+  <div class="container-lg">
+    <div class="section__head"><span class="tag tag--green">Phase 1</span><h2>De la photo à la fiche, automatiquement</h2></div>
+    <ul class="list-center">
+      <li>Photographier les articles et demander à Mistral d'en dresser la liste avec descriptions.</li>
+      <li>Calculer le prix de vente à partir du prix du neuf, par un algorithme dédié.</li>
+      <li>Injecter automatiquement les informations en stock.</li>
+    </ul>
+    <p style="text-align:center;margin-top:1.2rem;"><img src="{{ "/assets/img/mistral_objets.png" | relative_url }}" alt="Détection d'objets sur une photo par l'IA" style="width:100%;"></p>
+  </div>
+</section>
 
-<h2 style="text-align: center;">Phase 1</h2>
-
-<ul class="list-center">
-   <li>Prendre une photo des articles et demander à Mistral de nous faire une liste avec la description</li>
-   <li>Créer un algorythme qui va recherche le prix de l'article neuf et calculer le prix de vente</li>
-   <li>Entrer les informations automatiquement en stock</li>
-</ul>
-
-<img src="/assets/img/mistral_objets.png" alt="drawing" width="100%"/>
-
-<h2 style="text-align: center;">Phase 2</h2>
-
-<ul class="list-center">
-   <li>Connecter nos caméras et en déduire l'ensemble des stocks entrant et sortant en faisant de la detection d'objets grâce aux outils d'IA</li>
-</ul>
-<img src="/assets/img/person_truck.png" alt="drawing" width="100%"/>
+<section class="section">
+  <div class="container-lg">
+    <div class="section__head"><span class="tag">Phase 2</span><h2>Compter les entrées et sorties à la caméra</h2></div>
+    <ul class="list-center">
+      <li>Connecter nos caméras pour déduire les stocks entrants et sortants, par détection d'objets.</li>
+    </ul>
+    <p style="text-align:center;margin-top:1.2rem;"><img src="{{ "/assets/img/person_truck.png" | relative_url }}" alt="Détection d'objets au déchargement d'un camion" style="width:100%;"></p>
+  </div>
+</section>

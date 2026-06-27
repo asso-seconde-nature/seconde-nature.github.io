@@ -1,0 +1,104 @@
+{%- comment -%}
+  Formulaire de contact — envoi via FormSubmit.co (cf. site.form_target dans _config.yml).
+  Fonctionne sans JS (POST classique + redirection /merci) ; amélioré en AJAX si JS dispo.
+{%- endcomment -%}
+<form class="form" id="contactForm"
+      action="https://formsubmit.co/{{ site.form_target }}"
+      method="POST"
+      data-ajax="https://formsubmit.co/ajax/{{ site.form_target }}">
+
+  <!-- Réglages FormSubmit -->
+  <input type="hidden" name="_subject" value="[Site Seconde Nature] Nouveau message">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_next" value="{{ '/merci/' | absolute_url }}">
+  <!-- Anti-spam : doit rester vide -->
+  <div class="form__honey" aria-hidden="true">
+    <label>Ne rien écrire ici <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
+  </div>
+
+  <div class="row2">
+    <div class="field">
+      <label for="cf-name">Nom <span class="req" aria-hidden="true">*</span></label>
+      <input id="cf-name" type="text" name="Nom" required autocomplete="name">
+    </div>
+    <div class="field">
+      <label for="cf-email">Email <span class="req" aria-hidden="true">*</span></label>
+      <input id="cf-email" type="email" name="email" required autocomplete="email">
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="cf-motif">Motif</label>
+    <select id="cf-motif" name="Motif">
+      <option value="">Question générale</option>
+      <option value="dons">Don d'objets</option>
+      <option value="benevolat">Devenir bénévole</option>
+      <option value="partenariat">Devenir partenaire</option>
+      <option value="action">Proposer une action / un événement</option>
+      <option value="repair">Repair Café</option>
+      <option value="pret">Prêt / emprunt d'objets</option>
+      <option value="livraison">Livraison</option>
+      <option value="scenographie">Scénographie d'espace</option>
+      <option value="autre">Autre</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="cf-message">Message <span class="req" aria-hidden="true">*</span></label>
+    <textarea id="cf-message" name="message" required></textarea>
+  </div>
+
+  <p class="form__note">Les champs marqués <span class="req">*</span> sont obligatoires. Nous utilisons votre email uniquement pour vous répondre.</p>
+  <p class="form__status" id="cf-status" role="status" aria-live="polite"></p>
+
+  <button type="submit" class="btn btn-tag">Envoyer le message</button>
+</form>
+
+<script>
+(function () {
+  var form = document.getElementById('contactForm');
+  if (!form) return;
+
+  // Pré-sélection du motif depuis l'URL (?motif=dons, etc.)
+  try {
+    var motif = new URLSearchParams(window.location.search).get('motif');
+    if (motif) {
+      var sel = form.querySelector('#cf-motif');
+      if (sel && sel.querySelector('option[value="' + CSS.escape(motif) + '"]')) sel.value = motif;
+    }
+  } catch (e) {}
+
+  var status = document.getElementById('cf-status');
+  var btn = form.querySelector('button[type="submit"]');
+
+  form.addEventListener('submit', function (e) {
+    if (form.querySelector('[name="_honey"]').value) { e.preventDefault(); return; } // bot
+    var url = form.getAttribute('data-ajax');
+    if (!url || !window.fetch) return; // pas de JS/fetch : POST classique + /merci
+
+    e.preventDefault();
+    status.className = 'form__status';
+    btn.disabled = true;
+    var original = btn.textContent;
+    btn.textContent = 'Envoi…';
+
+    fetch(url, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        if (data && (data.success === true || data.success === 'true')) {
+          status.textContent = 'Merci, votre message a bien été envoyé. Nous vous répondrons rapidement.';
+          status.classList.add('is-ok');
+          form.reset();
+        } else {
+          throw new Error(data && data.message ? data.message : 'erreur');
+        }
+      })
+      .catch(function () {
+        status.textContent = "L'envoi a échoué. Réessayez, ou écrivez-nous directement à asso.seconde.nature@gmail.com.";
+        status.classList.add('is-err');
+      })
+      .finally(function () { btn.disabled = false; btn.textContent = original; });
+  });
+})();
+</script>

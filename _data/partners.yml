@@ -44,6 +44,43 @@
   image: /assets/img/ecologic.png
   link: "https://www.ecologic-france.com/"
   link_note: "Site"
+- name: "Brico depôt Saint Georges des Coteaux"
+  description: "Brico depôt Saint Georges des Coteaux contribue à la recyclerie en fournissant des matériaux de construction et de bricolage."
+  image: /assets/img/bd.png
+  link: "https://www.bricodepot.fr/magasins/saintes"
+  link_note: "Site"
+- name: "Leroy Merlin Saintes"
+  description: "Leroy Merlin Saintes contribue à la recyclerie en fournissant des matériaux de construction et de bricolage."
+  image: /assets/img/lm.png
+  link: "https://www.leroymerlin.fr/magasins/saintes.html"
+  link_note: "Site"
+- name: "Kloovis"
+  description: "Kloovis contribue à la recyclerie en fournissant des objets neufs et reconditionnés."
+  image: /assets/img/kl.jpg
+  link: "https://kloovis.com/"
+  link_note: "Site"
+- name: "Gamm vert Saujon"
+  description: "Gammvert contribue à la recyclerie en fournissant des surplus d'objets."
+  image: /assets/img/gv.jpeg
+  link: "https://www.gammvert.fr/magasins/magasin-de-saujon"
+  link_note: "Site"
+- name: "Clarens Auto - Groupe Dubreuil"
+  description: "Clarens Auto contribue à la recyclerie en fournissant des objets du domaine industriel et automobile."
+  image: /assets/img/clarens.png
+  link: "https://www.clarens.auto/nos-centres-de-reconditionnement"
+  link_note: "Site"
+
+
+  
+
+
+
+  
+
+  
+
+
+  
 
 
 
