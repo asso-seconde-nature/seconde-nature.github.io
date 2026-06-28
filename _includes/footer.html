@@ -2,30 +2,37 @@
 
   <footer class="site-footer">
     <div class="container-lg">
-      <p class="brand">Seconde Nature</p>
-      <p class="addr">
-        8, rue du Bouil Bleu — 17250 Saint-Porchaire<br>
-        SIRET 941 702 995 00015
-      </p>
-      <p class="addr addr--tel">
-        {% octicon device-mobile height:16 %}
-        <a href="tel:+33744811660">07 44 81 16 60</a>
-      </p>
-      <div class="site-footer__links">
-        <a href="{{ "/contact/" | relative_url }}" aria-label="Nous écrire">
-          {% octicon inbox height:22 %}<span class="sr-only">Contact</span>
-        </a>
-        <a href="https://www.facebook.com/groups/assosecondenature?locale=fr_FR" target="_blank" rel="noopener" aria-label="Groupe Facebook">
-          {% octicon comment-discussion height:22 %}<span class="sr-only">Groupe Facebook</span>
-        </a>
-        <a href="https://caa0e864.sibforms.com/serve/MUIFAAkZtm13vqLNVxCBn1ODeEMrbTWnkFlKSKvnvM0ZzvI0Z5LHZJ41t1SsNvJfsrJtU0Uh0_D3wfZDCWdvA5WkbP5HizK52pxCP7WBw2kmWBNGgu9mJfi1R_6zaEVYUs5Wqs0X0y9VeG9w4-ECSAISvQCINiTUGWEP_9x78VLMrF9Tz_m_jfS4e9MS6EyqZfJUAEVnDAJaywIT" target="_blank" rel="noopener" aria-label="Newsletter">
-          {% octicon mail height:22 %}<span class="sr-only">Newsletter</span>
-        </a>
-        <a href="https://www.pappers.fr/entreprise/seconde-nature-941702995" target="_blank" rel="noopener" aria-label="Mentions légales">
-          {% octicon law height:22 %}<span class="sr-only">Mentions légales</span>
-        </a>
+      <div class="site-footer__main">
+        <p class="brand">Seconde Nature</p>
+        <p class="addr">
+          8, rue du Bouil Bleu — 17250 Saint-Porchaire<br>
+          SIRET 941 702 995 00015
+        </p>
+        <p class="addr addr--tel">
+          {% octicon device-mobile height:16 %}
+          <a href="tel:+33744811660">07 44 81 16 60</a>
+        </p>
+        <div class="site-footer__links">
+          <a href="{{ "/contact/" | relative_url }}" aria-label="Nous écrire">
+            {% octicon inbox height:22 %}<span class="sr-only">Contact</span>
+          </a>
+          <a href="https://www.facebook.com/groups/assosecondenature?locale=fr_FR" target="_blank" rel="noopener" aria-label="Groupe Facebook">
+            {% octicon comment-discussion height:22 %}<span class="sr-only">Groupe Facebook</span>
+          </a>
+          <a href="https://caa0e864.sibforms.com/serve/MUIFAAkZtm13vqLNVxCBn1ODeEMrbTWnkFlKSKvnvM0ZzvI0Z5LHZJ41t1SsNvJfsrJtU0Uh0_D3wfZDCWdvA5WkbP5HizK52pxCP7WBw2kmWBNGgu9mJfi1R_6zaEVYUs5Wqs0X0y9VeG9w4-ECSAISvQCINiTUGWEP_9x78VLMrF9Tz_m_jfS4e9MS6EyqZfJUAEVnDAJaywIT" target="_blank" rel="noopener" aria-label="Newsletter">
+            {% octicon mail height:22 %}<span class="sr-only">Newsletter</span>
+          </a>
+          <a href="https://www.pappers.fr/entreprise/seconde-nature-941702995" target="_blank" rel="noopener" aria-label="Mentions légales">
+            {% octicon law height:22 %}<span class="sr-only">Mentions légales</span>
+          </a>
+        </div>
+        <p class="addr" style="margin-top:1.4rem;opacity:.7">&copy; {{ site.time | date: '%Y' }} Seconde Nature</p>
       </div>
-      <p class="addr" style="margin-top:1.4rem;opacity:.7">&copy; {{ site.time | date: '%Y' }} Seconde Nature</p>
+
+      <div class="site-footer__impact">
+        <p class="site-footer__impact-title">En 2025, Seconde Nature a sauvegardé grâce à vous :</p>
+        <script data-name="impact-co2" src="https://impactco2.fr/iframe.js" data-type="comparateur/etiquette-animee" data-search="?value=40600&comparisons=tshirtencoton,chauffagegaz,hotel,piscine&language=fr&theme=default"></script>
+      </div>
     </div>
   </footer>
 

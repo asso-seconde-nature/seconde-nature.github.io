@@ -308,6 +308,14 @@ p  { margin: 0 0 1rem; max-width: 68ch; }
   margin-top: 3rem;
   text-align: center;
 }
+.site-footer .container-lg {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.site-footer__main { flex: 1 1 auto; }
 .site-footer p { max-width: 60ch; margin-inline: auto; }
 .site-footer .brand { font-family: var(--display); font-weight: 700; font-size: var(--step-1); color: #fff; }
 .site-footer .addr { font-family: var(--mono); font-size: var(--step--1); line-height: 1.8; }
@@ -319,6 +327,15 @@ p  { margin: 0 0 1rem; max-width: 68ch; }
 .site-footer__links a { color: #cfe6cf; display: inline-flex; }
 .site-footer__links a:hover { color: #fff; }
 .site-footer__links svg { fill: currentColor; }
+.site-footer__impact { flex: 0 1 auto; text-align: right; }
+.site-footer__impact-title { font-family: var(--mono); font-size: var(--step--1); color: #fff; margin: 0 0 .8rem auto; max-width: 32ch; }
+.site-footer__impact iframe { display: block; margin-left: auto; max-width: 100%; }
+@media (max-width: 768px) {
+  .site-footer .container-lg { justify-content: center; }
+  .site-footer__impact { text-align: center; margin-top: 1rem; }
+  .site-footer__impact-title { margin-inline: auto; }
+  .site-footer__impact iframe { margin-inline: auto; }
+}
 
 // ===================================================================
 //  PHASE 2 — composants de contenu (pages intérieures)
