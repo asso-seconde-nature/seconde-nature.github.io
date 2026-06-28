@@ -20,6 +20,23 @@
   domains:
       - 'Materiaux'
       - 'Jardin'
+- name: Alexandra
+  content: "Administratrice"
+  image: /assets/img/alexandra.jpeg
+  keywords:
+      - 'Communication'
+      - 'Partenariat'
+  domains:
+      - 'Environnement'
+- name: Thomas
+  content: "Administrateur"
+  image: /assets/img/thomas.jpeg
+  keywords:
+      - 'Coordination'
+      - 'Sécurité'
+      - 'Secourisme'
+  domains:
+      - 'Materiaux'
 - name: Amandine
   content: "Coordinatrice"
   image: /assets/img/amandine.jpeg
@@ -28,58 +45,6 @@
       - 'Reseaux sociaux'
   domains:
       - 'Bois'
-- name: Anne Laure
-  content: "Bénévole"
-  image: /assets/img/person.png
-  keywords:
-      - 'Coordination'
-      - 'Reseaux sociaux'
-      - 'Vinted'
-      - 'Secourisme'
-  domains:
-      - 'Jouets'
-      - 'Vétements'
-- name: Emilie
-  content: "Bénévole"
-  image: /assets/img/person.png
-  keywords:
-      - 'Coordination'
-      - 'Partenariat'
-  domains:
-      - 'Bijoux'
-      - 'Vétements'
-- name: Romain
-  content: "Bénévole"
-  image: /assets/img/person.png
-  keywords:
-      - 'Travaux'
-  domains:
-      - 'Materiaux'
-- name: Thomas
-  content: "Bénévole"
-  image: /assets/img/thomas.jpeg
-  keywords:
-      - 'Coordination'
-      - 'Système information'
-      - 'Sécurité'
-      - 'Secourisme'
-  domains:
-      - ''
-- name: Domi
-  content: "Bénévole"
-  image: /assets/img/person.png
-  keywords:
-      - 'Travaux'
-  domains:
-      - 'Materiaux'
-      - 'Hifi'
-- name: Thierry
-  content: "Bénévole"
-  image: /assets/img/person.png
-  keywords:
-      - 'Travaux'
-  domains:
-      - 'Materiaux'
 
 
   
