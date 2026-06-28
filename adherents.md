@@ -7,7 +7,7 @@ description: "Adhérez à la recyclerie Seconde Nature comme adhérent·e et/ou 
   <div class="container-lg">
     <span class="tag tag--green">Adhésion</span>
     <h1>Rejoignez-nous, adhérent·e ou bénévole.</h1>
-    <p class="lead">L'adhésion donne accès à l'apport d'objets, au prêt, et soutient toute l'activité de la recyclerie. Ça se passe ci-dessous.</p>
+    <p class="lead">L'adhésion donne accès à nos journées Dons, au café associatif, au prêt, et soutient toute l'activité de la recyclerie. Ça se passe ci-dessous.</p>
   </div>
 </section>
 

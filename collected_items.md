@@ -17,7 +17,7 @@ description: "Ce que la recyclerie Seconde Nature collecte et les objets que vou
     <p>La recyclerie procède à des collectes auprès de ses partenaires locaux pour récupérer des objets jetés, inutilisés ou invendus.</p>
 
     <h2>Apport volontaire</h2>
-    <p>Seuls les <span class="badge bg-warning">adhérents</span> peuvent apporter des objets. La politique d'apport et de collecte est <span class="badge bg-warning">décidée par le bureau</span> et peut être revue chaque année.</p>
+    <p>La politique d'apport et de collecte est <span class="badge bg-warning">décidée par le bureau</span> et peut être revue chaque année.</p>
     <p>Les objets doivent être fonctionnels et en bon état d'utilisation, propres et à l'usure modérée. Ils peuvent être <span class="badge bg-success">acceptés</span>, <span class="badge bg-warning">acceptés sous conditions</span> ou <span class="badge bg-danger">refusés</span>. Le responsable des apports peut refuser un article selon son <span class="badge bg-warning">état</span> (hors d'usage, cassé, sale, usure avancée…), même s'il figure comme autorisé dans le tableau ci-dessous.</p>
   </div>
 </section>

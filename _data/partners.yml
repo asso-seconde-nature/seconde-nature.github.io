@@ -69,6 +69,29 @@
   image: /assets/img/clarens.png
   link: "https://www.clarens.auto/nos-centres-de-reconditionnement"
   link_note: "Site"
+- name: "Les Restos du Coeur 17"
+  description: "Seconde Nature fournis aux Restos du Coeur des objets de seconde vie pour les personnes en difficulté."
+  image: /assets/img/resto.svg
+  link: "https://ad17.restosducoeur.org/"
+  link_note: "Site"
+- name: "Léa Nature"
+  description: "Léa Nature contribue à la recyclerie en fournissant des objets du domaine industriel et alimentaire."
+  image: /assets/img/lea.svg
+  link: "https://www.leanature.com/"
+  link_note: "Site"
+- name: "Doumen"
+  description: "Doumen contribue à la recyclerie en fournissant des objets de récupération (vélo, jouets d'exterieur)."
+  image: /assets/img/doumen.png
+  link: "https://www.doumen.fr/"
+  link_note: "Site"
+
+
+
+
+  
+
+
+  
 
 
   

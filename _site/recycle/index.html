@@ -75,7 +75,7 @@
                 </ul>
               </li>
               <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
-              <li class="nav-item"><a class="nav-link nav-cta nav-cta--ghost" href="https://www.vinted.fr/member/271052251-secondenature17" target="_blank" rel="noopener">Boutique&nbsp;↗</a></li>
+              <li class="nav-item"><a class="nav-link nav-cta--vinted" href="https://www.vinted.fr/member/271052251-secondenature17" target="_blank" rel="noopener" aria-label="Notre boutique Vinted (nouvel onglet)" title="Notre boutique Vinted"><img src="/assets/img/vinted.png" alt="Vinted" class="nav-vinted-icon" width="30" height="30" loading="lazy"><span class="nav-vinted-label">Notre<br>Boutique</span></a></li>
               <li class="nav-item"><a class="nav-link nav-cta nav-cta--solid" href="/adherents">Adhérer</a></li>
             </ul>
           </div>
@@ -106,28 +106,71 @@
 
 <section class="section section--paper">
   <div class="container-lg">
-    <div class="section__head"><span class="tag">Le magasin</span><h2>L'organisation des objets</h2></div>
-    <img src="/assets/img/plan.png" alt="Plan d'organisation des objets dans le magasin" style="width:100%;" />
+    <div class="section__head"><span class="tag">Le magasin</span><h2>L'implantation</h2></div>
+      <div class="embed-frame">
+          <iframe height="500" allowfullscreen="" allow="geolocation" title="Carte d'accès à la recyclerie" src="//umap.openstreetmap.fr/fr/map/seconde-nature_1163837?scaleControl=true&amp;miniMap=true&amp;scrollWheelZoom=true&amp;zoomControl=true&amp;editMode=disabled&amp;moreControl=true&amp;searchControl=null&amp;tilelayersControl=null&amp;embedControl=null&amp;datalayersControl=true&amp;onLoadPanel=none&amp;captionBar=false&amp;captionMenus=true#19/45.82805/-0.78452"></iframe>
+      </div>
   </div>
 </section>
 
 <section class="section">
   <div class="container-lg">
     <div class="section__head"><span class="tag tag--red">Photos</span><h2>Un aperçu des rayons</h2></div>
-    <div id="carouselRecyclerie" class="carousel slide">
+    
+    <div id="carouselRecyclerie" class="carousel slide carousel--recyclerie" data-bs-ride="carousel">
       <div class="carousel-indicators">
-        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="1" aria-label="Slide 2"></button>
-        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="2" aria-label="Slide 3"></button>
-        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="3" aria-label="Slide 4"></button>
-        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="4" aria-label="Slide 5"></button>
+        
+        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Photo 1"></button>
+        
+        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="1" aria-label="Photo 2"></button>
+        
+        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="2" aria-label="Photo 3"></button>
+        
+        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="3" aria-label="Photo 4"></button>
+        
+        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="4" aria-label="Photo 5"></button>
+        
+        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="5" aria-label="Photo 6"></button>
+        
+        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="6" aria-label="Photo 7"></button>
+        
+        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="7" aria-label="Photo 8"></button>
+        
       </div>
       <div class="carousel-inner">
-        <div class="carousel-item active"><img src="/assets/img/1.jpg" class="d-block w-100" alt="Commodes et tables basses" /><div class="carousel-caption d-none d-md-block"><h5>Commodes et tables basses</h5></div></div>
-        <div class="carousel-item"><img src="/assets/img/2.jpg" class="d-block w-100" alt="Tapis, matelas et coffres" /><div class="carousel-caption d-none d-md-block"><h5>Tapis, matelas et vieux coffres</h5></div></div>
-        <div class="carousel-item"><img src="/assets/img/3.jpg" class="d-block w-100" alt="Tables et étagères" /><div class="carousel-caption d-none d-md-block"><h5>Tables et étagères</h5></div></div>
-        <div class="carousel-item"><img src="/assets/img/4.jpg" class="d-block w-100" alt="Aspirateurs" /><div class="carousel-caption d-none d-md-block"><h5>Aspirateurs</h5></div></div>
-        <div class="carousel-item"><img src="/assets/img/5.jpg" class="d-block w-100" alt="Matériaux, bois et plaques" /><div class="carousel-caption d-none d-md-block"><h5>Matériaux, bois et plaques</h5></div></div>
+        
+        <div class="carousel-item active">
+          <img src="/assets/img/caroussel/648087299_122115096615221709_8781923907340241209_n.jpg" class="d-block w-100" alt="La recyclerie — photo 1" loading="lazy" />
+        </div>
+        
+        <div class="carousel-item">
+          <img src="/assets/img/caroussel/653706993_122116493793221709_4359387780449534248_n.jpg" class="d-block w-100" alt="La recyclerie — photo 2" loading="lazy" />
+        </div>
+        
+        <div class="carousel-item">
+          <img src="/assets/img/caroussel/668971203_122120467563221709_5479956984672356421_n.jpg" class="d-block w-100" alt="La recyclerie — photo 3" loading="lazy" />
+        </div>
+        
+        <div class="carousel-item">
+          <img src="/assets/img/caroussel/704487202_122126108127221709_3761001897826228559_n.jpg" class="d-block w-100" alt="La recyclerie — photo 4" loading="lazy" />
+        </div>
+        
+        <div class="carousel-item">
+          <img src="/assets/img/caroussel/707379717_122126767911221709_7535992003273945316_n.jpg" class="d-block w-100" alt="La recyclerie — photo 5" loading="lazy" />
+        </div>
+        
+        <div class="carousel-item">
+          <img src="/assets/img/caroussel/714791663_122128269765221709_7829844884533593235_n.jpg" class="d-block w-100" alt="La recyclerie — photo 6" loading="lazy" />
+        </div>
+        
+        <div class="carousel-item">
+          <img src="/assets/img/caroussel/719941997_122128269627221709_7547154862217965895_n.jpg" class="d-block w-100" alt="La recyclerie — photo 7" loading="lazy" />
+        </div>
+        
+        <div class="carousel-item">
+          <img src="/assets/img/caroussel/730474824_122129692209221709_700603967847509991_n.jpg" class="d-block w-100" alt="La recyclerie — photo 8" loading="lazy" />
+        </div>
+        
       </div>
       <button class="carousel-control-prev" type="button" data-bs-target="#carouselRecyclerie" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Précédent</span></button>
       <button class="carousel-control-next" type="button" data-bs-target="#carouselRecyclerie" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Suivant</span></button>
@@ -144,6 +187,10 @@
       <p class="addr">
         8, rue du Bouil Bleu — 17250 Saint-Porchaire<br>
         SIRET 941 702 995 00015
+      </p>
+      <p class="addr addr--tel">
+        <svg height="16" class="octicon octicon-device-mobile" viewBox="0 0 16 16" version="1.1" width="16" aria-hidden="true"><path d="M3.75 0h8.5C13.216 0 14 .784 14 1.75v12.5A1.75 1.75 0 0 1 12.25 16h-8.5A1.75 1.75 0 0 1 2 14.25V1.75C2 .784 2.784 0 3.75 0ZM3.5 1.75v12.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25V1.75a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25ZM8 13a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>
+        <a href="tel:+33744811660">07 44 81 16 60</a>
       </p>
       <div class="site-footer__links">
         <a href="/contact/" aria-label="Nous écrire">

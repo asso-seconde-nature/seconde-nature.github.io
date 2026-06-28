@@ -71,7 +71,7 @@ h3 { font-size: var(--step-2); }
 h4 { font-size: var(--step-1); }
 p  { margin: 0 0 1rem; max-width: 68ch; }
 
-.lead { font-size: var(--step-1); color: var(--ink-soft); line-height: 1.45; }
+.lead { font-size: var(--step-1); color: var(--ink-soft); line-height: 1.45; max-width: none; }
 .measure-center { margin-inline: auto; }
 
 // ---- L'ÉTIQUETTE : composant signature -----------------------------
@@ -213,6 +213,12 @@ p  { margin: 0 0 1rem; max-width: 68ch; }
 .nav-cta--solid:hover { background: var(--green-deep) !important; border-color: var(--green-deep); color:#fff !important; }
 .nav-cta--ghost { color: var(--ink) !important; }
 .nav-cta--ghost:hover { background: var(--ink); color: var(--paper) !important; }
+// Boutique Vinted : pastille icône à la place du libellé texte
+.site-header .nav-cta--vinted { display: inline-flex; align-items: center; gap: .4rem; padding: .25rem .4rem !important; background: transparent !important; }
+.nav-vinted-label { font-family: var(--mono); text-transform: uppercase; font-size: .62rem; line-height: 1.05; letter-spacing: .03em; font-weight: 500; }
+.nav-vinted-icon { width: 30px; height: 30px; border-radius: 7px; display: block; transition: transform .15s ease, box-shadow .15s ease; }
+.site-header .nav-cta--vinted:hover .nav-vinted-icon,
+.site-header .nav-cta--vinted:focus-visible .nav-vinted-icon { transform: translateY(-1px); box-shadow: var(--shadow); }
 
 .navbar-toggler { border-color: var(--line); }
 .navbar-toggler:focus { box-shadow: 0 0 0 3px rgba(28,122,51,.3); }
@@ -228,9 +234,9 @@ p  { margin: 0 0 1rem; max-width: 68ch; }
   background: repeating-linear-gradient(90deg, var(--green) 0 22px, var(--kraft-deep) 22px 30px);
   opacity: .5;
 }
-.hero h1 { max-width: 14ch; }
+.hero h1 { max-width: none; }
 .hero .rrr { color: var(--green); }
-.hero__lead { max-width: 46ch; margin-top: .4rem; }
+.hero__lead { max-width: none; margin-top: .4rem; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.7rem; }
 .hero__stats { display: flex; flex-wrap: wrap; gap: 1.6rem 2.4rem; margin-top: 2.4rem; }
 .stat__num { font-family: var(--display); font-weight: 800; font-size: var(--step-2); color: var(--green-deep); line-height: 1; }
@@ -239,7 +245,7 @@ p  { margin: 0 0 1rem; max-width: 68ch; }
 // ---- Sections ------------------------------------------------------
 .section { padding: clamp(2.5rem, calc(1.6rem + 4vw), 5rem) 0; }
 .section--paper { background: var(--paper); border-block: 1px solid var(--line); }
-.section__head { max-width: 60ch; margin-bottom: 2.2rem; }
+.section__head { max-width: none; margin-bottom: 2.2rem; }
 .section__head.center { margin-inline: auto; text-align: center; }
 
 // ---- Cartes objectifs / services ----------------------------------
@@ -305,6 +311,10 @@ p  { margin: 0 0 1rem; max-width: 68ch; }
 .site-footer p { max-width: 60ch; margin-inline: auto; }
 .site-footer .brand { font-family: var(--display); font-weight: 700; font-size: var(--step-1); color: #fff; }
 .site-footer .addr { font-family: var(--mono); font-size: var(--step--1); line-height: 1.8; }
+.site-footer .addr--tel { display: inline-flex; align-items: center; gap: .4rem; margin-top: .6rem; }
+.site-footer .addr--tel svg { fill: currentColor; }
+.site-footer .addr--tel a { color: #cfe6cf; text-decoration: none; }
+.site-footer .addr--tel a:hover { color: #fff; }
 .site-footer__links { display: flex; justify-content: center; gap: 1.4rem; margin-top: 1.4rem; }
 .site-footer__links a { color: #cfe6cf; display: inline-flex; }
 .site-footer__links a:hover { color: #fff; }
@@ -319,8 +329,8 @@ p  { margin: 0 0 1rem; max-width: 68ch; }
   padding: clamp(2rem, calc(1.4rem + 3vw), 3.6rem) 0 clamp(1.4rem, calc(1rem + 2vw), 2.2rem);
   border-bottom: 1px solid var(--line);
 }
-.page-hero h1 { max-width: 18ch; margin-bottom: .3rem; }
-.page-hero .lead { max-width: 60ch; }
+.page-hero h1 { max-width: none; margin-bottom: .3rem; }
+.page-hero .lead { max-width: none; }
 
 // ---- Prose / listes -----------------------------------------------
 .prose { max-width: 72ch; }
@@ -398,6 +408,9 @@ main .table tbody tr.table-info    { --bs-table-bg: #dde9e0; }
 // ---- Carrousel (recyclerie / bénévoles) ---------------------------
 .carousel { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
 .carousel-item img { max-height: 560px; object-fit: cover; }
+// Carrousel photos recyclerie : largeur bornée + cadre uniforme (images portrait/paysage mélangées)
+.carousel--recyclerie { max-width: 760px; margin-inline: auto; background: #000; }
+.carousel--recyclerie .carousel-item img { aspect-ratio: 4 / 3; max-height: none; height: 100%; object-fit: cover; }
 .carousel-caption { background: rgba(15,61,28,.72); border-radius: 5px; padding: .35rem .8rem; left: 50%; right: auto; transform: translateX(-50%); width: max-content; max-width: 90%; bottom: 1rem; }
 .carousel-caption h5 { font-family: var(--display); margin: 0; color: #fff; }
 

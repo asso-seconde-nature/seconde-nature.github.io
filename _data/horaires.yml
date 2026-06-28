@@ -10,25 +10,25 @@
   horaires_repair: "Fermé"
   status_repair: danger
 - name: Mercredi
-  horaires: "14H-18H"
+  horaires: "10H-18H"
   status: success
-  horaires_repair: "Consulter agenda (selon dispo benevoles)"
-  status_repair: danger
+  horaires_repair: "10H-18H"
+  status_repair: success
 - name: Jeudi
-  horaires: "14H-18H"
-  status: success
-  horaires_repair: "Consulter agenda (selon dispo benevoles)"
+  horaires: "Fermé"
+  status: danger
+  horaires_repair: "Fermé"
   status_repair: danger
 - name: Vendredi
   horaires: "14H-18H"
   status: success
-  horaires_repair: "Consulter agenda (selon dispo benevoles)"
-  status_repair: danger
+  horaires_repair: "10H-12H"
+  status_repair: success
 - name: Samedi
   horaires: "10H-18H"
   status: success
-  horaires_repair: "Consulter agenda (selon dispo benevoles)"
-  status_repair: success
+  horaires_repair: "Fermé"
+  status_repair: danger
 - name: Dimanche
   horaires: "Fermé"
   status: danger

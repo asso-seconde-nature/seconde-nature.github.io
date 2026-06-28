@@ -30,6 +30,10 @@ description: "Écrire à la recyclerie Seconde Nature : don d'objets, bénévola
           <a href="mailto:asso.seconde.nature@gmail.com">asso.seconde.nature@gmail.com</a>
         </p>
         <p>
+          <strong>Téléphone</strong><br>
+          <a href="tel:+33744811660">07 44 81 16 60</a>
+        </p>
+        <p>
           <strong>Réseaux</strong><br>
           <a href="https://www.facebook.com/groups/assosecondenature?locale=fr_FR" target="_blank" rel="noopener">Groupe Facebook</a>
         </p>

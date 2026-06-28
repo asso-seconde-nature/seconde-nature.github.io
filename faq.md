@@ -16,7 +16,7 @@ description: "Les réponses aux questions les plus fréquentes sur la recyclerie
     <div class="accordion" id="faqAccordion">
 
       <div class="accordion-item">
-        <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq0" aria-expanded="false" aria-controls="faq0">Qui participe à cette association ?</button></h2>
+        <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq0" aria-expanded="false" aria-controls="faq0">Qui est membre du bureau de cette association ?</button></h2>
         <div id="faq0" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
           <div class="accordion-body">
             <div class="row g-3">
@@ -56,9 +56,6 @@ description: "Les réponses aux questions les plus fréquentes sur la recyclerie
         <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
           <div class="accordion-body">
             <p>La recyclerie est située au 8 rue du Bouil Bleu, 17250 Saint-Porchaire.</p>
-            <div class="embed-frame">
-              <iframe height="500" allowfullscreen allow="geolocation" title="Carte d'accès à la recyclerie" src="//umap.openstreetmap.fr/fr/map/seconde-nature_1163837?scaleControl=true&miniMap=true&scrollWheelZoom=true&zoomControl=true&editMode=disabled&moreControl=true&searchControl=null&tilelayersControl=null&embedControl=null&datalayersControl=true&onLoadPanel=none&captionBar=false&captionMenus=true#19/45.82805/-0.78452"></iframe>
-            </div>
           </div>
         </div>
       </div>
@@ -77,7 +74,7 @@ description: "Les réponses aux questions les plus fréquentes sur la recyclerie
         <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">Quels sont les horaires d'ouverture ?</button></h2>
         <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
           <div class="accordion-body">
-            <p>La recyclerie ouvre selon la disponibilité des bénévoles. L'agenda à jour est sur la page Horaires.</p>
+            <p>L'agenda à jour est sur la page Horaires.</p>
             <a href="{{ "/infos" | relative_url }}" class="btn btn-ghost">Voir les horaires</a>
           </div>
         </div>
@@ -87,7 +84,7 @@ description: "Les réponses aux questions les plus fréquentes sur la recyclerie
         <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">Peut-on apporter des objets ?</button></h2>
         <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
           <div class="accordion-body">
-            <p><span class="badge bg-success">Oui</span> — il faut être <a href="{{ "/adherents" | relative_url }}">adhérent·e</a>, vérifier que vos objets figurent dans la <a href="{{ "/collected_items" | relative_url }}">liste des objets autorisés</a>, puis prendre rendez-vous par email (asso.seconde.nature@gmail.com).</p>
+            <p><span class="badge bg-success">Oui</span> — il faut vérifier que vos objets figurent dans la <a href="{{ "/collected_items" | relative_url }}">liste des objets autorisés</a>, puis prendre  <a href="{{ "/contact/?motif=dons" | relative_url }}" class="btn btn-tag">rendez-vous</a></p>
           </div>
         </div>
       </div>

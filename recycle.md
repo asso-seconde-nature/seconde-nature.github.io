@@ -22,28 +22,29 @@ description: "La recyclerie Seconde Nature : on collecte les objets, on les valo
 
 <section class="section section--paper">
   <div class="container-lg">
-    <div class="section__head"><span class="tag">Le magasin</span><h2>L'organisation des objets</h2></div>
-    <img src="{{ "/assets/img/plan.png" | relative_url }}" alt="Plan d'organisation des objets dans le magasin" style="width:100%;">
+    <div class="section__head"><span class="tag">Le magasin</span><h2>L'implantation</h2></div>
+      <div class="embed-frame">
+          <iframe height="500" allowfullscreen allow="geolocation" title="Carte d'accès à la recyclerie" src="//umap.openstreetmap.fr/fr/map/seconde-nature_1163837?scaleControl=true&miniMap=true&scrollWheelZoom=true&zoomControl=true&editMode=disabled&moreControl=true&searchControl=null&tilelayersControl=null&embedControl=null&datalayersControl=true&onLoadPanel=none&captionBar=false&captionMenus=true#19/45.82805/-0.78452"></iframe>
+      </div>
   </div>
 </section>
 
 <section class="section">
   <div class="container-lg">
     <div class="section__head"><span class="tag tag--red">Photos</span><h2>Un aperçu des rayons</h2></div>
-    <div id="carouselRecyclerie" class="carousel slide">
+    {% assign slides = site.static_files | where_exp: "f", "f.path contains '/assets/img/caroussel/'" | sort: "name" %}
+    <div id="carouselRecyclerie" class="carousel slide carousel--recyclerie" data-bs-ride="carousel">
       <div class="carousel-indicators">
-        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="1" aria-label="Slide 2"></button>
-        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="2" aria-label="Slide 3"></button>
-        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="3" aria-label="Slide 4"></button>
-        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="4" aria-label="Slide 5"></button>
+        {% for s in slides %}
+        <button type="button" data-bs-target="#carouselRecyclerie" data-bs-slide-to="{{ forloop.index0 }}"{% if forloop.first %} class="active" aria-current="true"{% endif %} aria-label="Photo {{ forloop.index }}"></button>
+        {% endfor %}
       </div>
       <div class="carousel-inner">
-        <div class="carousel-item active"><img src="{{ "/assets/img/1.jpg" | relative_url }}" class="d-block w-100" alt="Commodes et tables basses"><div class="carousel-caption d-none d-md-block"><h5>Commodes et tables basses</h5></div></div>
-        <div class="carousel-item"><img src="{{ "/assets/img/2.jpg" | relative_url }}" class="d-block w-100" alt="Tapis, matelas et coffres"><div class="carousel-caption d-none d-md-block"><h5>Tapis, matelas et vieux coffres</h5></div></div>
-        <div class="carousel-item"><img src="{{ "/assets/img/3.jpg" | relative_url }}" class="d-block w-100" alt="Tables et étagères"><div class="carousel-caption d-none d-md-block"><h5>Tables et étagères</h5></div></div>
-        <div class="carousel-item"><img src="{{ "/assets/img/4.jpg" | relative_url }}" class="d-block w-100" alt="Aspirateurs"><div class="carousel-caption d-none d-md-block"><h5>Aspirateurs</h5></div></div>
-        <div class="carousel-item"><img src="{{ "/assets/img/5.jpg" | relative_url }}" class="d-block w-100" alt="Matériaux, bois et plaques"><div class="carousel-caption d-none d-md-block"><h5>Matériaux, bois et plaques</h5></div></div>
+        {% for s in slides %}
+        <div class="carousel-item{% if forloop.first %} active{% endif %}">
+          <img src="{{ s.path | relative_url }}" class="d-block w-100" alt="La recyclerie — photo {{ forloop.index }}" loading="lazy">
+        </div>
+        {% endfor %}
       </div>
       <button class="carousel-control-prev" type="button" data-bs-target="#carouselRecyclerie" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Précédent</span></button>
       <button class="carousel-control-next" type="button" data-bs-target="#carouselRecyclerie" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Suivant</span></button>

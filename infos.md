@@ -22,14 +22,14 @@ description: "Horaires d'ouverture de la recyclerie Seconde Nature à Saint-Porc
 
 <section class="section section--paper">
   <div class="container-lg">
-    <div class="section__head"><span class="tag">Repères</span><h2>Horaires hebdomadaires théoriques</h2><p class="lead">Donnés à titre indicatif, selon la disponibilité des bénévoles.</p></div>
+    <div class="section__head"><span class="tag">Repères</span><h2>Horaires hebdomadaires théoriques</h2><p class="lead">Donnés à titre indicatif</p></div>
     <table class="table table-striped">
       <thead>
-        <tr><th scope="col">Jour</th><th scope="col">Recyclerie</th><th scope="col">Réparation</th></tr>
+        <tr><th scope="col">Jour</th><th scope="col">Recyclerie</th><th scope="col">Matériauthèque</th></tr>
       </thead>
       <tbody>
         {% for hi in site.data.horaires %}
-        <tr class="table-{{ hi.status }}"><th scope="row">{{ hi.name }}</th><td>{{ hi.horaires }}</td><td>{{ hi.horaires_repair }}</td></tr>
+        <tr><th scope="row">{{ hi.name }}</th><td class="table-{{ hi.status }}">{{ hi.horaires }}</td><td class="table-{{ hi.status_repair }}">{{ hi.horaires_repair }}</td></tr>
         {% endfor %}
       </tbody>
     </table>
