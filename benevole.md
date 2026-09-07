@@ -1,19 +1,34 @@
 ---
 layout: home
-title: Bénévolat
+title: Recrutement
 description: "Devenez bénévole de la recyclerie Seconde Nature : donnez un peu de temps, beaucoup de sens."
 ---
 <section class="page-hero">
   <div class="container-lg">
     <span class="tag tag--red">Rejoindre l'équipe</span>
-    <h1>Appel à bénévoles</h1>
+    <h1>Recrutements & Bénévolat</h1>
     <p class="lead">Un peu de temps libre et l'envie d'agir pour le réemploi, le lien social et l'environnement ? On vous attend.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="container-lg">
-    <div class="section__head"><span class="tag tag--green">Pourquoi nous rejoindre</span><h2>Ce que vous venez chercher (et donner)</h2></div>
+    <div class="section__head"><span class="tag tag--green">Poste ouvert</span><h2>Coordinat(eur-rice) de la recyclerie</h2></div>
+    <ul class="list-center">
+      <li>Vous avez un solide bagage en <strong>gestion</strong> d'association.</li>
+      <li>Vous voulez œuvrer pour <strong>le recyclage, le lien social et l'environnement</strong>.</li>
+      <li>Vous souhaitez participer à nos nombreux <strong>projets</strong>, developper vos compétences — et apprendre en retour.</li>
+    </ul>
+    <div style="display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:1.4rem;">
+      <a href="{{ "/assets/doc/fiche_poste_coordination.pdf" | relative_url }}" target="_blank" rel="noopener" class="btn btn-ghost">Fiche de poste</a>
+      <a href="https://candidat.francetravail.fr/offres/recherche/detail/210RGNT" target="_blank" class="btn btn-ghost">Postuler sur France Travail</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container-lg">
+    <div class="section__head"><span class="tag tag--green">Pourquoi nous rejoindre en tant que bénévole ?</span><h2>Ce que vous venez chercher (et donner)</h2></div>
     <ul class="list-center">
       <li>Vous avez un peu de <strong>temps libre</strong> à offrir.</li>
       <li>Vous voulez œuvrer pour <strong>le recyclage, le lien social et l'environnement</strong>.</li>

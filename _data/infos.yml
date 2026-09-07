@@ -20,14 +20,6 @@
   domains:
       - 'Materiaux'
       - 'Jardin'
-- name: Alexandra
-  content: "Administratrice"
-  image: /assets/img/alexandra.jpeg
-  keywords:
-      - 'Communication'
-      - 'Partenariat'
-  domains:
-      - 'Environnement'
 - name: Thomas
   content: "Administrateur"
   image: /assets/img/thomas.jpeg
@@ -37,14 +29,6 @@
       - 'Secourisme'
   domains:
       - 'Materiaux'
-- name: Amandine
-  content: "Coordinatrice"
-  image: /assets/img/amandine.jpeg
-  keywords:
-      - 'Coordination'
-      - 'Reseaux sociaux'
-  domains:
-      - 'Bois'
 
 
   
