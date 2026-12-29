@@ -7,7 +7,7 @@ description: "Ce que la recyclerie Seconde Nature collecte et les objets que vou
   <div class="container-lg">
     <span class="tag">Collecte &amp; apport</span>
     <h1>Quels objets peut-on apporter ?</h1>
-    <p class="lead">La recyclerie collecte chez ses partenaires locaux et accepte les apports des adhérent·es, sous conditions.</p>
+    <p class="lead">La recyclerie collecte chez ses partenaires locaux et accepte les apports de tous, sous conditions.</p>
   </div>
 </section>
 
@@ -21,6 +21,8 @@ description: "Ce que la recyclerie Seconde Nature collecte et les objets que vou
     <p>Les objets doivent être fonctionnels et en bon état d'utilisation, propres et à l'usure modérée. Ils peuvent être <span class="badge bg-success">acceptés</span>, <span class="badge bg-warning">acceptés sous conditions</span> ou <span class="badge bg-danger">refusés</span>. Le responsable des apports peut refuser un article selon son <span class="badge bg-warning">état</span> (hors d'usage, cassé, sale, usure avancée…), même s'il figure comme autorisé dans le tableau ci-dessous.</p>
   </div>
 </section>
+
+{% include application.html %}
 
 <section class="section section--paper">
   <div class="container-lg">
