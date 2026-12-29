@@ -22,6 +22,8 @@ description: "Ce que la recyclerie Seconde Nature collecte et les objets que vou
   </div>
 </section>
 
+{% include application.html %}
+
 <section class="section section--paper">
   <div class="container-lg">
     <div class="section__head"><span class="tag tag--green">Liste des objets</span><h2>Ce que l'on accepte</h2></div>

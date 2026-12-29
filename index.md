@@ -17,6 +17,8 @@ description: Recyclerie solidaire du Cœur de Saintonge — réemploi, réparati
   </div>
 </section>
 
+{% include application.html %}
+
 <section class="section section--paper">
   <div class="container-lg">
     <div class="section__head center">
