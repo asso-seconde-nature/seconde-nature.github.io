@@ -84,7 +84,7 @@ description: "Les réponses aux questions les plus fréquentes sur la recyclerie
         <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">Peut-on apporter des objets ?</button></h2>
         <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
           <div class="accordion-body">
-            <p><span class="badge bg-success">Oui</span> — il faut vérifier que vos objets figurent dans la <a href="{{ "/collected_items" | relative_url }}">liste des objets autorisés</a>, puis prendre  <a href="{{ "/contact/?motif=dons" | relative_url }}" class="btn btn-tag">rendez-vous</a></p>
+            <p><span class="badge bg-success">Oui</span> — il faut vérifier que vos objets figurent dans la <a href="{{ "/collected_items" | relative_url }}">liste des objets autorisés</a>, puis nous envoyer une photo avec l'<a href="https://chance.seconde-nature.net/?installer=1">application Seconde Chance</a> ou prendre <a href="{{ "/contact/?motif=dons" | relative_url }}" class="btn btn-tag">rendez-vous</a>. L'apport est ouvert à tous.</p>
           </div>
         </div>
       </div>

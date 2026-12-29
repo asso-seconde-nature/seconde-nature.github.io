@@ -7,7 +7,7 @@ description: "Ce que la recyclerie Seconde Nature collecte et les objets que vou
   <div class="container-lg">
     <span class="tag">Collecte &amp; apport</span>
     <h1>Quels objets peut-on apporter ?</h1>
-    <p class="lead">La recyclerie collecte chez ses partenaires locaux et accepte les apports des adhérent·es, sous conditions.</p>
+    <p class="lead">La recyclerie collecte chez ses partenaires locaux et accepte les apports de tous, sous conditions.</p>
   </div>
 </section>
 
