@@ -82,6 +82,7 @@ description: Recyclerie solidaire du Cœur de Saintonge — réemploi, réparati
           asso.seconde.nature@gmail.com
         </p>
         <a class="btn btn-tag" href="{{ "/contact/" | relative_url }}">Nous écrire</a>
+        <a class="btn btn-ghost" href="{{ "/plan/" | relative_url }}">Voir le plan</a>
       </div>
       <div class="hours__cal">
         <iframe title="Calendrier d'ouverture de la recyclerie" src="https://calendar.google.com/calendar/embed?height=700&wkst=2&ctz=Europe%2FParis&showPrint=0&mode=WEEK&src=NDQzMDBmZDg3ODcxMTM0YjM5ZTc5NTNkZDhkMTBjMzEyYmY5NTViNjllYmNkZTg1NGYwOGExYzYxYTJmZjg3YkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%230b8043" height="700" frameborder="0" scrolling="no"></iframe>
