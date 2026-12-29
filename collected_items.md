@@ -22,6 +22,18 @@ description: "Ce que la recyclerie Seconde Nature collecte et les objets que vou
   </div>
 </section>
 
+<section class="section" id="proposer-un-objet" style="padding-bottom:0;scroll-margin-top:7rem;">
+  <div class="container-lg">
+    <div class="section__head"><span class="tag tag--green">En vidéo</span><h2>Proposer un objet avec Seconde Chance</h2><p class="lead" id="tuto-particuliers">De la photo à notre réponse, avec ou sans moyen de transport. 1 min 14, sans son.</p></div>
+    <div class="media" style="max-width:960px;margin-inline:auto;">
+      <video controls playsinline preload="metadata" width="1920" height="1080" poster="{{ "/assets/video/tuto_collecte_1_particuliers.webp" | relative_url }}" aria-describedby="tuto-particuliers">
+        <source src="{{ "/assets/video/tuto_collecte_1_particuliers.mp4" | relative_url }}" type="video/mp4">
+        Votre navigateur ne peut pas lire cette vidéo.
+      </video>
+    </div>
+  </div>
+</section>
+
 {% include application.html %}
 
 <section class="section section--paper">
