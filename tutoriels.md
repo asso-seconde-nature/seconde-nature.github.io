@@ -34,7 +34,7 @@ description: "Les tutoriels vidéo pour les bénévoles de la recyclerie Seconde
 
 <section class="section section--paper" id="adhesion">
   <div class="container-lg">
-    <div class="section__head"><span class="tag tag--green">Caisse</span><h2>Enregistrer une adhésion</h2><p class="lead">De l'article « Adhésion » au reçu, avec la fiche de la personne. 1 min 17, sans son.</p></div>
+    <div class="section__head"><span class="tag tag--green">Caisse</span><h2>Enregistrer une adhésion</h2><p class="lead">De l'article « Adhésion » au reçu, pour une nouvelle personne ou un renouvellement. 1 min 59, sans son.</p></div>
     <div class="media" style="max-width:960px;margin-inline:auto;">
       <video controls playsinline preload="metadata" width="1920" height="1080" poster="{{ "/assets/video/tuto_adhesion.webp" | relative_url }}" aria-describedby="tuto-adhesion">
         <source src="{{ "/assets/video/tuto_adhesion.mp4" | relative_url }}" type="video/mp4">
@@ -42,13 +42,20 @@ description: "Les tutoriels vidéo pour les bénévoles de la recyclerie Seconde
       </video>
     </div>
     <div class="prose" id="tuto-adhesion" style="margin:2rem auto 0;">
-      <h3>À retenir : toujours demander l'adresse e-mail</h3>
+      <h3>Nouvelle personne : toujours demander l'adresse e-mail</h3>
       <ol>
         <li>Rayon Adhésion, puis article Adhésion.</li>
-        <li>Touche Client : chercher le nom, puis Entrée. Si la personne est déjà dans la liste, cliquer dessus.</li>
-        <li>Sinon, touche Créer : nom et prénom, e-mail, téléphone portable.</li>
+        <li>Touche Client : chercher le nom, puis Entrée. Si la personne n'est pas dans la liste, touche Créer.</li>
+        <li>Remplir le nom et le prénom, l'e-mail et le téléphone portable.</li>
         <li>Étiquette Adhérent, et une autre selon le cas : Bénévoles, Association, Commune ou Entreprise.</li>
         <li>Enregistrer, puis encaisser.</li>
+      </ol>
+      <h3>Déjà dans la liste : lire la date, pas le statut</h3>
+      <ol>
+        <li>Touche Client : chercher le nom, puis Entrée.</li>
+        <li>Les trois traits à droite du nom, puis Modifier les détails, et l'onglet Notes.</li>
+        <li>« Date anniversaire adhésion » est le jour où l'adhésion se termine. Si la date est passée, il faut renouveler. Le statut écrit dessous peut être ancien.</li>
+        <li>Ignorer, puis cliquer sur le nom, choisir l'article Adhésion et encaisser.</li>
       </ol>
     </div>
   </div>
