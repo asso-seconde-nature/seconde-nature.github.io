@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Tutoriels
-description: "Les tutoriels vidéo pour les bénévoles de la recyclerie Seconde Nature : prise en main de la caisse et sorties de stock."
+description: "Les tutoriels vidéo pour les bénévoles de la recyclerie Seconde Nature : caisse, sorties de stock et réception des objets."
 ---
 <section class="page-hero">
   <div class="container-lg">
@@ -83,6 +83,35 @@ description: "Les tutoriels vidéo pour les bénévoles de la recyclerie Seconde
       <p>Même à zéro, un article reste en vente. S'il n'en reste plus, décocher « Point de Vente » sur sa fiche, puis enregistrer.</p>
       <h3>Pas de fiche dans Odoo ?</h3>
       <p>Il n'y a rien à sortir, et il ne faut pas en créer. Dans tous les cas, noter l'appareil dans le tableau « Traçabilité rebus/dons ».</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper" id="reception" style="scroll-margin-top:7rem;">
+  <div class="container-lg">
+    <div class="section__head"><span class="tag tag--green">Réception</span><h2>Recevoir un objet avec Seconde Chance</h2><p class="lead">Donner un numéro à chaque objet qui arrive. 55 secondes, sans son.</p></div>
+    <div class="media" style="max-width:960px;margin-inline:auto;">
+      <video controls playsinline preload="metadata" width="1920" height="1080" poster="{{ "/assets/video/tuto_collecte_2_benevoles.webp" | relative_url }}" aria-describedby="tuto-reception">
+        <source src="{{ "/assets/video/tuto_collecte_2_benevoles.mp4" | relative_url }}" type="video/mp4">
+        Votre navigateur ne peut pas lire cette vidéo.
+      </video>
+    </div>
+    <div class="prose" id="tuto-reception" style="margin:2rem auto 0;">
+      <h3>L'objet est annoncé : reprendre son numéro</h3>
+      <ol>
+        <li>Demander l'e-mail de réponse reçu par la personne.</li>
+        <li>Écrire le numéro SC sur l'étiquette de l'objet.</li>
+        <li>Donner ce numéro à la coordinatrice.</li>
+      </ol>
+      <p>Ne pas refaire de photo : l'objet serait compté deux fois.</p>
+      <h3>Personne ne l'a annoncé : le prendre en photo</h3>
+      <ol>
+        <li>Viser le carré affiché en zone de tri, une seule fois par téléphone. Le mot « Équipe » apparaît en haut de l'application.</li>
+        <li>Déposer mes objets : prendre la photo et noter ce qui manque ou ne marche pas.</li>
+        <li>Écrire son prénom, puis envoyer.</li>
+        <li>Écrire la référence SC affichée sur l'étiquette, une par objet.</li>
+        <li>Laisser l'objet en zone de tri : la coordinatrice relit la fiche avant la mise en vente.</li>
+      </ol>
     </div>
   </div>
 </section>
