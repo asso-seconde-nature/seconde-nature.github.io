@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Tutoriels
-description: "Les tutoriels vidéo pour les bénévoles de la recyclerie Seconde Nature : prise en main de la caisse."
+description: "Les tutoriels vidéo pour les bénévoles de la recyclerie Seconde Nature : prise en main de la caisse et sorties de stock."
 ---
 <section class="page-hero">
   <div class="container-lg">
@@ -57,6 +57,32 @@ description: "Les tutoriels vidéo pour les bénévoles de la recyclerie Seconde
         <li>« Date anniversaire adhésion » est le jour où l'adhésion se termine. Si la date est passée, il faut renouveler. Le statut écrit dessous peut être ancien.</li>
         <li>Ignorer, puis cliquer sur le nom, choisir l'article Adhésion et encaisser.</li>
       </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="rebut" style="scroll-margin-top:7rem;">
+  <div class="container-lg">
+    <div class="section__head"><span class="tag tag--green">Stock</span><h2>Mettre un appareil au rebut (DEEE)</h2><p class="lead">Sortir d'Odoo un appareil électrique hors d'usage. 2 min 19, sans son.</p></div>
+    <div class="media" style="max-width:960px;margin-inline:auto;">
+      <video controls playsinline preload="metadata" width="1920" height="1080" poster="{{ "/assets/video/tuto_rebut.webp" | relative_url }}" aria-describedby="tuto-rebut">
+        <source src="{{ "/assets/video/tuto_rebut.mp4" | relative_url }}" type="video/mp4">
+        Votre navigateur ne peut pas lire cette vidéo.
+      </video>
+    </div>
+    <div class="prose" id="tuto-rebut" style="margin:2rem auto 0;">
+      <h3>Sortir l'appareil du stock</h3>
+      <ol>
+        <li>Inventaire, Produits : chercher le numéro, sinon le nom, et comparer la photo.</li>
+        <li>Cliquer sur la quantité en stock et retenir l'emplacement. Si elle est à zéro, passer directement à la caisse.</li>
+        <li>Opérations, Rebut, Nouveau : choisir l'article et la raison « defectueux ».</li>
+        <li>Emplacement d'origine : celui qu'indique Odoo. Emplacement de rebut : Rebut DEEE.</li>
+        <li>Valider. Si Odoo annonce une quantité insuffisante : Ignorer, puis corriger l'origine.</li>
+      </ol>
+      <h3>Le retirer de la caisse</h3>
+      <p>Même à zéro, un article reste en vente. S'il n'en reste plus, décocher « Point de Vente » sur sa fiche, puis enregistrer.</p>
+      <h3>Pas de fiche dans Odoo ?</h3>
+      <p>Il n'y a rien à sortir, et il ne faut pas en créer. Dans tous les cas, noter l'appareil dans le tableau « Traçabilité rebus/dons ».</p>
     </div>
   </div>
 </section>
