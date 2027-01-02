@@ -36,16 +36,14 @@
     </div>
   </footer>
 
-  <!-- Popup fermeture pour travaux -->
+  <!-- Popup réouverture : ne s'affiche plus après le 9 janvier 2027 à 18 h (voir le script plus bas) -->
   <div class="modal fade" id="travauxModal" tabindex="-1" aria-labelledby="travauxModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
       <div class="modal-content travaux-modal">
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
         <div class="modal-body">
-          <span class="travaux-icon" aria-hidden="true">🚧</span>
-          <p class="tag tag--red travaux-tag">Travaux - retard!</p>
-          <p class="travaux-msg">La recyclerie Seconde Nature est fermée jusqu'au 09/01/2027 pour cause de travaux avec ses aléas.</p>
-          <p class="travaux-msg">Merci pour votre compréhension.</p>
+          <span class="travaux-icon" aria-hidden="true">🎉</span>
+          <p class="travaux-msg" id="travauxModalLabel">Réouverture le samedi 9&nbsp;janvier&nbsp;2027 à&nbsp;10&nbsp;h</p>
           <button type="button" class="btn btn-tag" data-bs-dismiss="modal">J'ai compris</button>
         </div>
       </div>
@@ -55,6 +53,7 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
   <script>
     (function () {
+      if (Date.now() >= Date.parse('2027-01-09T18:00:00+01:00')) return;
       if (sessionStorage.getItem('travauxSeen')) return;
       var el = document.getElementById('travauxModal');
       if (!el || typeof bootstrap === 'undefined') return;
